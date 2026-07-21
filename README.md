@@ -62,6 +62,7 @@
 
 | Project | Description | Tools |
 |--------|-------------|-------|
+| 🔹 [GenAI Document Assistant](https://github.com/AvnishButar/GenAI-Document-Assistant) | AI Driven Document Assistant System. | FAISS, TF-IDF, Vector Database |
 | 🔹 [Smart Attendance System using QR code](https://github.com/AvnishButar/Smart-Attendance-System-using-QR-code) | Predicts car price using ML model and Flask UI. | Flask, Pandas, Pickle |
 | 🔹 [CodeHelper](https://github.com/AvnishButar/CodeHelper) | Visualizes user activity & sentiment in social media feed. | SQL, Python, Tableau |
 | 🔹 [Smart Assistant for Research Summarization](https://github.com/AvnishButar/Smart-Assistant-for-Research-Summarization) | Estimates servo motor output using regression models. | Python, ML, UCI Dataset |
