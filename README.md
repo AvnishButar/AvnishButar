@@ -36,6 +36,12 @@
 <details>
 <summary><strong>💼 Experience</strong></summary>
 
+### 🧑‍💻 PowerBI Intern @ SmartInternz (Jun 2025 – Sept 2023)
+
+- Understood the full data analytics lifecycle.
+- Worked with real-world datasets and tools like Excel, SQL, Power BI, Tableau.
+- Built dashboards and applied data wrangling techniques for storytelling.
+
 ### 🧑‍💻 Data Analyst Intern @ YBI Foundation (Jun 2023 – Aug 2023)
 
 - Understood the full data analytics lifecycle.
