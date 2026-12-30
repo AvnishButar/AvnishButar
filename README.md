@@ -24,7 +24,7 @@
 <summary><strong>📚 Education</strong></summary>
 
 - 🎓 **Noida Institute of Engineering and Technology** (2022 – 2026)  
-  B.Tech in Data Science — *CGPA: 8.25*
+  B.Tech in Data Science — *CGPA: 8.36*
 
 - 🏫 **Jawahar Navodaya Vidyalaya, Sardhana** (2019 – 2020)  
   Intermediate (PCM) — *Percentage: 87.8%*
@@ -37,14 +37,16 @@
 <summary><strong>💼 Experience</strong></summary>
 
 ### Python Developer Intern @TechnoHunk Info Solutions(Jun 2026 - Present) 
-
-### 🧑‍💻 PowerBI Intern @ SmartInternz (Jun 2025 – Sept 2023)
+- Contributed to the backend of a logistics management platform with 115+ REST APIs covering purchase and sales records, product and raw-material inventory, employee and customer management, and accounts, built with Python and FastAPI.
+- Developed and maintained API endpoints and database models using SQLAlchemy and PostgreSQL, managing relational data across inventory, transactions, and accounting modules.
+- Gathered requirements directly from the client, converted them into backend tasks, and demonstrated features in product demos, then applied their feedback in later iterations.
+### PowerBI Intern @ SmartInternz (Jun 2025 – Sept 2023)
 
 - Understood the full data analytics lifecycle.
 - Worked with real-world datasets and tools like Excel, SQL, Power BI, Tableau.
 - Built dashboards and applied data wrangling techniques for storytelling.
 
-### 🧑‍💻 Data Analyst Intern @ YBI Foundation (Jun 2023 – Aug 2023)
+### Data Analyst Intern @ YBI Foundation (Jun 2023 – Aug 2023)
 
 - Understood the full data analytics lifecycle.
 - Worked with real-world datasets and tools like Excel, SQL, Power BI, Tableau.
@@ -70,8 +72,8 @@
 
 | Project | Description | Tools |
 |--------|-------------|-------|
-| 🔹 [GenAI Document Assistant](https://github.com/AvnishButar/GenAI-Document-Assistant) | AI Driven Document Assistant System. | FAISS, TF-IDF, Vector Database |
-| 🔹 [Smart Attendance System using QR code](https://github.com/AvnishButar/Smart-Attendance-System-using-QR-code) | Predicts car price using ML model and Flask UI. | Flask, Pandas, Pickle |
+| 🔹 [Legal Document RAG Assistant](https://github.com/AvnishButar/GenAI-Document-Assistant) | AI Driven Document Assistant System. | Python, BM25 ,NLP(Legal NER), Ollama |
+| 🔹 [Customer Churn Prediction System](https://github.com/AvnishButar/churn-prediction) | Predicts car price using ML model and Flask UI. | Python, Pandas, Scikit-Learn, FastAPI |
 | 🔹 [CodeHelper](https://github.com/AvnishButar/CodeHelper) | Visualizes user activity & sentiment in social media feed. | SQL, Python, Tableau |
 | 🔹 [Smart Assistant for Research Summarization](https://github.com/AvnishButar/Smart-Assistant-for-Research-Summarization) | Estimates servo motor output using regression models. | Python, ML, UCI Dataset |
 
