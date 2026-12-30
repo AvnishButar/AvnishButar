@@ -36,6 +36,8 @@
 <details>
 <summary><strong>💼 Experience</strong></summary>
 
+### Python Developer Intern @TechnoHunk Info Solutions(Jun 2026 - Present) 
+
 ### 🧑‍💻 PowerBI Intern @ SmartInternz (Jun 2025 – Sept 2023)
 
 - Understood the full data analytics lifecycle.
